@@ -1,0 +1,189 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #fff4df;
+  --cream-deep: #f4e0bd;
+  --charcoal: #211714;
+  --charcoal-soft: #35251f;
+  --red: #9f1f16;
+  --red-deep: #761711;
+  --yellow: #f4b63f;
+  --green: #2f6f46;
+  --green-deep: #1f4b32;
+  --ink-muted: #735747;
+  --font-display: "Cabinet Grotesk", "Cooper Black", Georgia, serif;
+  --font-body: "Outfit", "Aptos", "Segoe UI", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: clip;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: clip;
+  background: var(--cream);
+  color: var(--charcoal);
+  font-family: var(--font-body);
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: var(--yellow);
+  color: var(--charcoal);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.paper-texture {
+  position: relative;
+}
+
+.paper-texture::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.28;
+  mix-blend-mode: multiply;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(33, 23, 20, 0.08) 0 1px, transparent 1px),
+    radial-gradient(circle at 80% 70%, rgba(159, 31, 22, 0.08) 0 1px, transparent 1px);
+  background-size: 18px 18px, 27px 27px;
+}
+
+.torn-edge {
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 96%,
+    96% 98%,
+    91% 95%,
+    86% 98%,
+    81% 96%,
+    75% 99%,
+    68% 96%,
+    61% 99%,
+    54% 96%,
+    48% 99%,
+    42% 96%,
+    35% 98%,
+    28% 96%,
+    21% 99%,
+    14% 96%,
+    7% 98%,
+    0 96%
+  );
+}
+
+.focus-ring {
+  outline: none;
+}
+
+.focus-ring:focus-visible {
+  box-shadow: 0 0 0 4px rgba(244, 182, 63, 0.55);
+}
+
+.nav-link {
+  color: rgba(255, 244, 223, 0.86) !important;
+}
+
+.nav-link:hover {
+  color: var(--yellow) !important;
+  background: rgba(255, 244, 223, 0.1);
+}
+
+.mobile-menu-button {
+  color: var(--cream) !important;
+}
+
+.cta-primary {
+  background: var(--yellow) !important;
+  color: var(--charcoal) !important;
+}
+
+.cta-primary:hover {
+  background: #ffd068 !important;
+}
+
+.cta-cream {
+  background: var(--cream) !important;
+  color: var(--charcoal) !important;
+}
+
+.cta-cream:hover {
+  background: #ffffff !important;
+}
+
+.cta-dark {
+  background: var(--charcoal) !important;
+  color: var(--cream) !important;
+}
+
+.cta-dark:hover {
+  background: var(--charcoal-soft) !important;
+}
+
+.cta-green {
+  background: var(--green) !important;
+  color: var(--cream) !important;
+}
+
+.cta-green:hover {
+  background: var(--green-deep) !important;
+}
+
+.cta-outline {
+  background: transparent !important;
+  color: var(--charcoal) !important;
+}
+
+.cta-outline:hover {
+  background: var(--charcoal) !important;
+  color: var(--cream) !important;
+}
+
+.zigzag-top {
+  position: relative;
+}
+
+.zigzag-top::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 100%;
+  height: 14px;
+  background:
+    linear-gradient(135deg, var(--red) 25%, transparent 25%) 0 0 / 18px 18px,
+    linear-gradient(225deg, var(--red) 25%, transparent 25%) 0 0 / 18px 18px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

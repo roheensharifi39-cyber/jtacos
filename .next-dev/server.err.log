@@ -1,0 +1,72 @@
+[browser] Image with src "/images/birria-tacos-placeholder.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading (file://C:/Users/Roheen/Desktop/Websites/J Tacos/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+[browser] Image with src "/images/birria-tacos-placeholder.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading (file://C:/Users/Roheen/Desktop/Websites/J Tacos/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+[browser] Image with src "/images/birria-tacos-placeholder.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading (file://C:/Users/Roheen/Desktop/Websites/J Tacos/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+[browser] Image with src "/images/birria-tacos-placeholder.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading (file://C:/Users/Roheen/Desktop/Websites/J Tacos/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+[browser] Image with src "/images/catering-placeholder.png" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height. (file://C:/Users/Roheen/Desktop/Websites/J Tacos/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+[browser] Image with src "/images/jtacos-truck.png" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height. (file://C:/Users/Roheen/Desktop/Websites/J Tacos/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+
+-----
+[1m[31mFATAL[39m[0m: An unexpected Turbopack error occurred. A panic log has been written to C:\Users\Roheen\AppData\Local\Temp\next-panic-83d981cf2fdefacbe37b9e1d88d631c2.log.
+
+To help make Turbopack better, report this error by clicking here: https://bugs.nextjs.org/search?category=turbopack-error-report&title=Turbopack%20Error%3A%20%5Bproject%5D%2Fapp%2Fglobals.css%20%5Bapp-client%5D%20%28css%29&body=Turbopack%20version%3A%20%60f37fad94%60%0ANext.js%20version%3A%20%600.0.0%60%0A%0AError%20message%3A%0A%60%60%60%0A%5Bproject%5D%2Fapp%2Fglobals.css%20%5Bapp-client%5D%20%28css%29%0A%0ACaused%20by%3A%0A-%20reading%20file%20%22C%3A%5C%5CUsers%5C%5CRoheen%5C%5CDesktop%5C%5CWebsites%5C%5CJ%20Tacos%5C%5C.qa%5C%5Cchrome-desktop-final%5C%5CGPUPersistentCache%5C%5CDawnGraphiteCache%5C%5CQFRPRRKRKWZNTFMPUJZIPW2HOZ5QE2WL%5C%5Ccache.db-wal%22%0A-%20The%20process%20cannot%20access%20the%20file%20because%20it%20is%20being%20used%20by%20another%20process.%20%28os%20error%2032%29%0A%0ADebug%20info%3A%0A-%20Execution%20of%20subscribe_issues_and_diags_operation%20failed%0A-%20Execution%20of%20%3CAppEndpoint%20as%20Endpoint%3E%3A%3Aserver_changed%20failed%0A-%20Execution%20of%20%2AProject%3A%3Aserver_changed%20failed%0A-%20Execution%20of%20%2AAppEndpointOutput%3A%3Aserver_assets%20failed%0A-%20Execution%20of%20AppEndpoint%3A%3Aoutput%20failed%0A-%20Execution%20of%20AppProject%3A%3Aapp_module_graphs%20failed%0A-%20Execution%20of%20%2A%3CAppEndpoint%20as%20Endpoint%3E%3A%3Aadditional_entries%20failed%0A-%20Execution%20of%20ModuleGraph%3A%3Afrom_graphs%20failed%0A-%20Execution%20of%20ModuleGraph%3A%3Acreate%20failed%0A-%20Execution%20of%20SingleModuleGraph%3A%3Anew_with_entries_visited_intern%20failed%0A-%20%5Bproject%5D%2Fapp%2Fglobals.css%20%5Bapp-client%5D%20%28css%29%0A-%20Execution%20of%20primary_chunkable_referenced_modules%20failed%0A-%20Execution%20of%20%3CCssModule%20as%20Module%3E%3A%3Areferences%20failed%0A-%20Execution%20of%20parse_css%20failed%0A-%20Execution%20of%20%3CPostCssTransformedAsset%20as%20Asset%3E%3A%3Acontent%20failed%0A-%20Execution%20of%20PostCssTransformedAsset%3A%3Aprocess%20failed%0A-%20Execution%20of%20evaluate_webpack_loader%20failed%0A-%20Execution%20of%20%3CDiskFileSystem%20as%20FileSystem%3E%3A%3Aread%20failed%0A-%20reading%20file%20%22C%3A%5C%5CUsers%5C%5CRoheen%5C%5CDesktop%5C%5CWebsites%5C%5CJ%20Tacos%5C%5C.qa%5C%5Cchrome-desktop-final%5C%5CGPUPersistentCache%5C%5CDawnGraphiteCache%5C%5CQFRPRRKRKWZNTFMPUJZIPW2HOZ5QE2WL%5C%5Ccache.db-wal%22%0A-%20The%20process%20cannot%20access%20the%20file%20because%20it%20is%20being%20used%20by%20another%20process.%20%28os%20error%2032%29%0A%60%60%60&labels=Turbopack,Turbopack%20Panic%20Backtrace
+-----
+
+
+-----
+[1m[31mFATAL[39m[0m: An unexpected Turbopack error occurred. A panic log has been written to C:\Users\Roheen\AppData\Local\Temp\next-panic-83d981cf2fdefacbe37b9e1d88d631c2.log.
+
+To help make Turbopack better, report this error by clicking here: https://bugs.nextjs.org/search?category=turbopack-error-report&title=Turbopack%20Error%3A%20%5Bproject%5D%2Fapp%2Fglobals.css%20%5Bapp-client%5D%20%28css%29&body=Turbopack%20version%3A%20%60f37fad94%60%0ANext.js%20version%3A%20%600.0.0%60%0A%0AError%20message%3A%0A%60%60%60%0A%5Bproject%5D%2Fapp%2Fglobals.css%20%5Bapp-client%5D%20%28css%29%0A%0ACaused%20by%3A%0A-%20reading%20file%20%22C%3A%5C%5CUsers%5C%5CRoheen%5C%5CDesktop%5C%5CWebsites%5C%5CJ%20Tacos%5C%5C.qa%5C%5Ccdp-map-1781825830369%5C%5CGPUPersistentCache%5C%5CDawnGraphiteCache%5C%5CQFRPRRKRKWZNTFMPUJZIPW2HOZ5QE2WL%5C%5Ccache.db-wal%22%0A-%20The%20process%20cannot%20access%20the%20file%20because%20it%20is%20being%20used%20by%20another%20process.%20%28os%20error%2032%29%0A%0ADebug%20info%3A%0A-%20Execution%20of%20subscribe_issues_and_diags_operation%20failed%0A-%20Execution%20of%20%3CAppEndpoint%20as%20Endpoint%3E%3A%3Aserver_changed%20failed%0A-%20Execution%20of%20%2AProject%3A%3Aserver_changed%20failed%0A-%20Execution%20of%20%2AAppEndpointOutput%3A%3Aserver_assets%20failed%0A-%20Execution%20of%20AppEndpoint%3A%3Aoutput%20failed%0A-%20Execution%20of%20AppProject%3A%3Aapp_module_graphs%20failed%0A-%20Execution%20of%20%2A%3CAppEndpoint%20as%20Endpoint%3E%3A%3Aadditional_entries%20failed%0A-%20Execution%20of%20ModuleGraph%3A%3Afrom_graphs%20failed%0A-%20Execution%20of%20ModuleGraph%3A%3Acreate%20failed%0A-%20Execution%20of%20SingleModuleGraph%3A%3Anew_with_entries_visited_intern%20failed%0A-%20%5Bproject%5D%2Fapp%2Fglobals.css%20%5Bapp-client%5D%20%28css%29%0A-%20Execution%20of%20primary_chunkable_referenced_modules%20failed%0A-%20Execution%20of%20%3CCssModule%20as%20Module%3E%3A%3Areferences%20failed%0A-%20Execution%20of%20parse_css%20failed%0A-%20Execution%20of%20%3CPostCssTransformedAsset%20as%20Asset%3E%3A%3Acontent%20failed%0A-%20Execution%20of%20PostCssTransformedAsset%3A%3Aprocess%20failed%0A-%20Execution%20of%20evaluate_webpack_loader%20failed%0A-%20Execution%20of%20track_glob%20failed%0A-%20Execution%20of%20track_glob_inner%20failed%0A-%20Execution%20of%20track_glob_inner%20failed%0A-%20Execution%20of%20track_glob_inner%20failed%0A-%20Execution%20of%20track_glob_inner%20failed%0A-%20Execution%20of%20%3CDiskFileSystem%20as%20FileSystem%3E%3A%3Aread%20failed%0A-%20reading%20file%20%22C%3A%5C%5CUsers%5C%5CRoheen%5C%5CDesktop%5C%5CWebsites%5C%5CJ%20Tacos%5C%5C.qa%5C%5Ccdp-map-1781825830369%5C%5CGPUPersistentCache%5C%5CDawnGraphiteCache%5C%5CQFRPRRKRKWZNTFMPUJZIPW2HOZ5QE2WL%5C%5Ccache.db-wal%22%0A-%20The%20process%20cannot%20access%20the%20file%20because%20it%20is%20being%20used%20by%20another%20process.%20%28os%20error%2032%29%0A%60%60%60&labels=Turbopack,Turbopack%20Panic%20Backtrace
+-----
+
+
+-----
+[1m[31mFATAL[39m[0m: An unexpected Turbopack error occurred. A panic log has been written to C:\Users\Roheen\AppData\Local\Temp\next-panic-83d981cf2fdefacbe37b9e1d88d631c2.log.
+
+To help make Turbopack better, report this error by clicking here: https://bugs.nextjs.org/search?category=turbopack-error-report&title=Turbopack%20Error%3A%20Failed%20to%20write%20app%20endpoint%20%2F_not-found%2Fpage&body=Turbopack%20version%3A%20%60f37fad94%60%0ANext.js%20version%3A%20%600.0.0%60%0A%0AError%20message%3A%0A%60%60%60%0AFailed%20to%20write%20app%20endpoint%20%2F_not-found%2Fpage%0A%0ACaused%20by%3A%0A-%20%5Bproject%5D%2Fapp%2Fglobals.css%20%5Bapp-client%5D%20%28css%29%0A-%20reading%20file%20%22C%3A%5C%5CUsers%5C%5CRoheen%5C%5CDesktop%5C%5CWebsites%5C%5CJ%20Tacos%5C%5C.qa%5C%5Ccdp-map-1781825830369%5C%5CGPUPersistentCache%5C%5CDawnGraphiteCache%5C%5CQFRPRRKRKWZNTFMPUJZIPW2HOZ5QE2WL%5C%5Ccache.db-wal%22%0A-%20The%20process%20cannot%20access%20the%20file%20because%20it%20is%20being%20used%20by%20another%20process.%20%28os%20error%2032%29%0A%0ADebug%20info%3A%0A-%20Execution%20of%20get_written_endpoint_with_issues_operation%20failed%0A-%20Execution%20of%20endpoint_write_to_disk%20failed%0A-%20Execution%20of%20%3CAppEndpoint%20as%20Endpoint%3E%3A%3Aoutput%20failed%0A-%20Failed%20to%20write%20app%20endpoint%20%2F_not-found%2Fpage%0A-%20Execution%20of%20%2Aall_asset_paths%20failed%0A-%20Execution%20of%20%2AAppEndpointOutput%3A%3Aoutput_assets%20failed%0A-%20Execution%20of%20AppEndpoint%3A%3Aoutput%20failed%0A-%20Execution%20of%20AppProject%3A%3Aapp_module_graphs%20failed%0A-%20Execution%20of%20%2A%3CAppEndpoint%20as%20Endpoint%3E%3A%3Aadditional_entries%20failed%0A-%20Execution%20of%20ModuleGraph%3A%3Afrom_graphs%20failed%0A-%20Execution%20of%20ModuleGraph%3A%3Acreate%20failed%0A-%20Execution%20of%20SingleModuleGraph%3A%3Anew_with_entries_visited_intern%20failed%0A-%20%5Bproject%5D%2Fapp%2Fglobals.css%20%5Bapp-client%5D%20%28css%29%0A-%20Execution%20of%20primary_chunkable_referenced_modules%20failed%0A-%20Execution%20of%20%3CCssModule%20as%20Module%3E%3A%3Areferences%20failed%0A-%20Execution%20of%20parse_css%20failed%0A-%20Execution%20of%20%3CPostCssTransformedAsset%20as%20Asset%3E%3A%3Acontent%20failed%0A-%20Execution%20of%20PostCssTransformedAsset%3A%3Aprocess%20failed%0A-%20Execution%20of%20evaluate_webpack_loader%20failed%0A-%20Execution%20of%20track_glob%20failed%0A-%20Execution%20of%20track_glob_inner%20failed%0A-%20Execution%20of%20track_glob_inner%20failed%0A-%20Execution%20of%20track_glob_inner%20failed%0A-%20Execution%20of%20track_glob_inner%20failed%0A-%20Execution%20of%20%3CDiskFileSystem%20as%20FileSystem%3E%3A%3Aread%20failed%0A-%20reading%20file%20%22C%3A%5C%5CUsers%5C%5CRoheen%5C%5CDesktop%5C%5CWebsites%5C%5CJ%20Tacos%5C%5C.qa%5C%5Ccdp-map-1781825830369%5C%5CGPUPersistentCache%5C%5CDawnGraphiteCache%5C%5CQFRPRRKRKWZNTFMPUJZIPW2HOZ5QE2WL%5C%5Ccache.db-wal%22%0A-%20The%20process%20cannot%20access%20the%20file%20because%20it%20is%20being%20used%20by%20another%20process.%20%28os%20error%2032%29%0A%60%60%60&labels=Turbopack,Turbopack%20Panic%20Backtrace
+-----
+
+[browser] Uncaught Error: An unexpected Turbopack error occurred. Please see the output of `next dev` for more details.
+    at getServerError (file://C:/Users/Roheen/Desktop/Websites/J Tacos/.next/dev/static/chunks/node_modules_next_dist_1gdrd03._.js:2075:62)
+    at <unknown> (file://C:/Users/Roheen/Desktop/Websites/J Tacos/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:3742:27)
+⨯ Error [TurbopackInternalError]: Failed to write app endpoint /_not-found/page
+
+Caused by:
+- [project]/app/globals.css [app-client] (css)
+- reading file "C:\\Users\\Roheen\\Desktop\\Websites\\J Tacos\\.qa\\cdp-map-1781825830369\\GPUPersistentCache\\DawnGraphiteCache\\QFRPRRKRKWZNTFMPUJZIPW2HOZ5QE2WL\\cache.db-wal"
+- The process cannot access the file because it is being used by another process. (os error 32)
+
+Debug info:
+- Execution of get_written_endpoint_with_issues_operation failed
+- Execution of endpoint_write_to_disk failed
+- Execution of <AppEndpoint as Endpoint>::output failed
+- Failed to write app endpoint /_not-found/page
+- Execution of *all_asset_paths failed
+- Execution of *AppEndpointOutput::output_assets failed
+- Execution of AppEndpoint::output failed
+- Execution of AppProject::app_module_graphs failed
+- Execution of *<AppEndpoint as Endpoint>::additional_entries failed
+- Execution of ModuleGraph::from_graphs failed
+- Execution of ModuleGraph::create failed
+- Execution of SingleModuleGraph::new_with_entries_visited_intern failed
+- [project]/app/globals.css [app-client] (css)
+- Execution of primary_chunkable_referenced_modules failed
+- Execution of <CssModule as Module>::references failed
+- Execution of parse_css failed
+- Execution of <PostCssTransformedAsset as Asset>::content failed
+- Execution of PostCssTransformedAsset::process failed
+- Execution of evaluate_webpack_loader failed
+- Execution of track_glob failed
+- Execution of track_glob_inner failed
+- Execution of track_glob_inner failed
+- Execution of track_glob_inner failed
+- Execution of track_glob_inner failed
+- Execution of <DiskFileSystem as FileSystem>::read failed
+- reading file "C:\\Users\\Roheen\\Desktop\\Websites\\J Tacos\\.qa\\cdp-map-1781825830369\\GPUPersistentCache\\DawnGraphiteCache\\QFRPRRKRKWZNTFMPUJZIPW2HOZ5QE2WL\\cache.db-wal"
+- The process cannot access the file because it is being used by another process. (os error 32)
+    at <unknown> (TurbopackInternalError: Failed to write app endpoint /_not-found/page) {
+  location: undefined
+}

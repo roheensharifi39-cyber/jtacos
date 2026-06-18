@@ -1,0 +1,8 @@
+
+> j-tacos@1.0.0 start
+> next start -p 3002
+
+▲ Next.js 16.2.9
+- Local:         http://localhost:3002
+- Network:       http://10.0.0.19:3002
+✓ Ready in 107ms
